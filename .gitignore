@@ -1,0 +1,52 @@
+```
+# Build and intermediate files
+/build/
+/bin/
+/analysis/
+
+# Generated plugin code
+/lib/generated_plugin_registrant.dart
+
+# Distribution
+/dist/
+
+# Environment variables
+.env
+.env.local
+.env.*
+!.env.example
+
+# Logs
+*.log
+
+# Coverage
+/coverage/
+
+# Dart tooling
+.dart_tool/
+.dart_tool/
+*.g.dart
+*.freezed.dart
+
+# Flutter tooling
+.flutter-plugins
+.flutter-plugin-dependencies
+.ios/
+.android/
+**/ios/.generated/
+**/android/local.properties
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Packages
+/pubspec.lock
+```
